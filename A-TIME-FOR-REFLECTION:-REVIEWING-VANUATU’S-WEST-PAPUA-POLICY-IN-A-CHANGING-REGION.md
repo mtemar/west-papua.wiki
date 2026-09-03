@@ -1,6 +1,7 @@
 # **RESPONSE TO JEAN-PAUL VIRELALA: VANUATU’S WEST PAPUA POLICY SHOULD BE REVIEWED, NOT SIMPLY REAFFIRMED**
 
-![alt](https://en.wikipedia.org/wiki/West_Papua_(province)#/media/File:West_Papua_in_Indonesia.svg)
+![Location of West Papua in Indonesia](https://commons.wikimedia.org/wiki/Special:FilePath/West_Papua_in_Indonesia.svg)
+*Map: Wikimedia Commons contributors.*
 
 Jean-Paul Virelala is right about one important point: the Government should clearly explain its current position on West Papua.
 
