@@ -1,0 +1,1 @@
+The views and opinions expressed in this article are solely those of the author. They are offered in a personal capacity to encourage informed, respectful and evidence-based public discussion. They do not represent the official position of any government, embassy, organisation, political party or other institution.
