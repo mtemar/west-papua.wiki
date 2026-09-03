@@ -1,4 +1,4 @@
-RESPONSE TO JEAN-PAUL VIRELALA: VANUATU’S WEST PAPUA POLICY SHOULD BE REVIEWED, NOT SIMPLY REAFFIRMED
+# **RESPONSE TO JEAN-PAUL VIRELALA: VANUATU’S WEST PAPUA POLICY SHOULD BE REVIEWED, NOT SIMPLY REAFFIRMED**
 
 Jean-Paul Virelala is right about one important point: the Government should clearly explain its current position on West Papua.
 
@@ -8,7 +8,7 @@ I say this after travelling to Indonesia several times and spending roughly six 
 
 What I discovered changed my own understanding of the issue.
 
-WE HAVE HEARD ONE SIDE FOR TOO LONG
+## # **WE HAVE HEARD ONE SIDE FOR TOO LONG**
 
 For decades, much of the information reaching Vanuatu about West Papua has come through independence activists, the ULMWP and associated advocacy networks. Consequently, many ni-Vanuatu have grown up hearing essentially one interpretation of a very complicated conflict.
 
@@ -30,7 +30,7 @@ None of this excuses brutality by Indonesian police or military personnel. An ab
 
 The same evidentiary standard should apply to everyone.
 
-WHAT ABOUT INDONESIA'S MILLIONS OF MELANESIANS?
+## WHAT ABOUT INDONESIA'S MILLIONS OF MELANESIANS?
 
 This is the question that increasingly interests me.
 
@@ -54,27 +54,27 @@ If Indonesia says that approximately 11–13 million of its citizens are Melanes
 
 Consider the scale of that figure. Even at the lower end of the estimate, we are discussing a population larger than the combined populations of several independent Melanesian Pacific countries and territories.
 
-Why should our engagement with Indonesian Melanesians therefore be centred almost entirely on the ULMWP and the independence struggle?
+**Why should our engagement with Indonesian Melanesians therefore be centred almost entirely on the ULMWP and the independence struggle?**
 
-Why not scholarships and education?
+**Why not scholarships and education?**
 
-Why not direct exchanges between Vanuatu and universities in Papua and Maluku?
+**Why not direct exchanges between Vanuatu and universities in Papua and Maluku?**
 
-Why not relationships between Indigenous Papuan and ni-Vanuatu businesses?
+**Why not relationships between Indigenous Papuan and ni-Vanuatu businesses?**
 
-Why not agriculture and fisheries cooperation?
+**Why not agriculture and fisheries cooperation?**
 
-Why not church, youth and sporting exchanges?
+**Why not church, youth and sporting exchanges?**
 
-Why not cultural exchanges between communities?
+**Why not cultural exchanges between communities?**
 
-Why not dialogue between chiefs and customary leaders?
+**Why not dialogue between chiefs and customary leaders?**
 
-Why not allow ordinary ni-Vanuatu to travel there, meet people and form their own understanding of Indonesia's Melanesian communities?
+**Why not allow ordinary ni-Vanuatu to travel there, meet people and form their own understanding of Indonesia's Melanesian communities?**
 
 To me, that represents a much broader and potentially more productive vision of Melanesian solidarity.
 
-SPECIAL AUTONOMY ALSO HAS TO BE PART OF THE DISCUSSION
+## SPECIAL AUTONOMY ALSO HAS TO BE PART OF THE DISCUSSION
 
 Another subject rarely explained properly in Vanuatu is Papua's special-autonomy system.
 
@@ -112,7 +112,7 @@ A new flag does not eliminate corruption. A referendum does not eliminate tribal
 
 Those institutions have to be built and maintained.
 
-AFTER 46 YEARS, WE HAVE THE RIGHT TO REVIEW OUR STRATEGY
+## AFTER 46 YEARS, WE HAVE THE RIGHT TO REVIEW OUR STRATEGY
 
 Vanuatu has advocated strongly for West Papua since around the time of our own independence.
 
@@ -156,7 +156,7 @@ Do we intend to spend another 40 years defining our relationship with Indonesia 
 
 Those positions are not mutually exclusive.
 
-THIS DOES NOT MEAN ABANDONING HUMAN RIGHTS
+## THIS DOES NOT MEAN ABANDONING HUMAN RIGHTS
 
 Reviewing our West Papua policy does not mean Vanuatu should become silent about human rights.
 
@@ -164,17 +164,17 @@ Quite the opposite.
 
 Vanuatu should insist on credible information and consistent standards.
 
-If Indonesian security personnel unlawfully kill or abuse Papuan civilians, condemn it and demand accountability.
+**If Indonesian security personnel unlawfully kill or abuse Papuan civilians, condemn it and demand accountability.**
 
-If armed separatists murder civilians, condemn it.
+**If armed separatists murder civilians, condemn it.**
 
-If Papuans kill other Papuans in tribal or communal violence, acknowledge it.
+**If Papuans kill other Papuans in tribal or communal violence, acknowledge it.**
 
-If government officials steal money intended for Papuan development, expose it.
+**If government officials steal money intended for Papuan development, expose it.**
 
-If old photographs are recycled and presented as new atrocities, correct the record.
+**If old photographs are recycled and presented as new atrocities, correct the record.**
 
-If claims cannot be independently verified, say so.
+**If claims cannot be independently verified, say so.**
 
 Human rights should not depend on which side committed the abuse.
 
@@ -182,7 +182,7 @@ And Melanesian solidarity should not require us to accept every statement made b
 
 Our allegiance should be to truth, human dignity and the interests of our own country—not automatically to Jakarta and not automatically to the ULMWP.
 
-JEAN-PAUL IS RIGHT ABOUT TRANSPARENCY — BUT WE SHOULD GO FURTHER
+## JEAN-PAUL IS RIGHT ABOUT TRANSPARENCY — BUT WE SHOULD GO FURTHER
 
 So on one central point, I agree with Jean-Paul Virelala.
 
@@ -190,27 +190,27 @@ Prime Minister Jotham Napat and his Government should explain Vanuatu's current 
 
 But I do not believe the only question should be:
 
-“Does Vanuatu still support West Papua independence?”
+**“Does Vanuatu still support West Papua independence?”**
 
 That is too narrow.
 
 After 46 years, we should be asking much bigger questions:
 
-What has Vanuatu's West Papua policy actually achieved?
+**What has Vanuatu's West Papua policy actually achieved?**
 
-What is our objective today—independence, self-determination, human-rights protection, greater autonomy, UN access, peaceful dialogue, or some combination of these?
+**What is our objective today—independence, self-determination, human-rights protection, greater autonomy, UN access, peaceful dialogue, or some combination of these?**
 
-What evidence are we using to formulate that policy?
+**What evidence are we using to formulate that policy?**
 
-Are we independently verifying information before repeating it internationally?
+**Are we independently verifying information before repeating it internationally?**
 
-Are we listening only to the ULMWP, or are we also listening to Papuans who hold different political views?
+**Are we listening only to the ULMWP, or are we also listening to Papuans who hold different political views?**
 
-Are we engaging Indigenous Papuan elected representatives, academics, churches, women, young people, customary leaders and businesses?
+**Are we engaging Indigenous Papuan elected representatives, academics, churches, women, young people, customary leaders and businesses?**
 
 And perhaps most importantly for our broader regional policy:
 
-Where do Indonesia's estimated 11–13 million Melanesians fit into Vanuatu's vision of the Melanesian family?
+**Where do Indonesia's estimated 11–13 million Melanesians fit into Vanuatu's vision of the Melanesian family?**
 
 That final question is where my own interest increasingly lies.
 
@@ -232,16 +232,16 @@ Vanuatu's foreign policy cannot remain frozen in 1980. The world has changed, In
 
 Governments have a responsibility to review policies when circumstances and evidence change.
 
-We can remain proudly Melanesian.
+**We can remain proudly Melanesian.**
 
-We can defend Indigenous Papuan human rights.
+**We can defend Indigenous Papuan human rights.**
 
-We can demand accountability from Indonesian authorities.
+**We can demand accountability from Indonesian authorities.**
 
-We can condemn violence committed by armed separatists.
+**We can condemn violence committed by armed separatists.**
 
-We can challenge misinformation from either side.
+**We can challenge misinformation from either side.**
 
 And at the same time, we can build a mature relationship with Indonesia and engage the millions of Melanesians who are Indonesian citizens.
 
-That is not abandoning West Papua. It is moving beyond slogans and turning Vanuatu's Melanesian solidarity into a serious, evidence-based and forward-looking foreign policy.
+**That is not abandoning West Papua. It is moving beyond slogans and turning Vanuatu's Melanesian solidarity into a serious, evidence-based and forward-looking foreign policy.**
