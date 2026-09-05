@@ -77,6 +77,44 @@ Consider the scale of that figure. Even at the lower end of the estimate, we are
 
 To me, that represents a much broader and potentially more productive vision of Melanesian solidarity.
 
+WE ALSO NEED TO UNDERSTAND WHAT “WEST PAPUA” MEANS TODAY
+
+There is another problem that this discussion has exposed: many people outside Indonesia have surprisingly little knowledge of Papua's present political and administrative structure.
+
+Even the terminology we continue to use can create confusion.
+
+Today, the Indonesian-administered western half of New Guinea is not administratively one province called “West Papua.” It is divided into six provinces: Papua, West Papua, Southwest Papua, Central Papua, Highland Papua and South Papua.
+
+“West Papua” is therefore used in two different ways. West Papua Province (Papua Barat) is one specific Indonesian province. But “West Papua” is also used by independence activists and internationally as a political or geographical term for the much larger Indonesian-administered western half of New Guinea.
+
+That distinction matters.
+
+Indonesia is a sovereign state, and the creation and administration of its provinces are matters carried out through Indonesia's constitutional and legal system. Whether someone agrees with Jakarta's Papua policies or not, journalists, governments and commentators should at least accurately describe the territory as it exists today.
+
+In fact, the map originally used with this article unintentionally demonstrated the problem. It showed West Papua Province, while the political discussion concerned the much broader Papuan region. That is a useful correction to make, but it also reveals how easily people outside Indonesia—including in the Pacific—can discuss “West Papua” without understanding the administrative reality on the ground.
+
+This is something Pacific media should also take seriously. If we are reporting specifically about Central Papua, Highland Papua, South Papua or another province, we should identify it correctly rather than automatically labelling everything “West Papua.”
+
+The same principle applies to political representation.
+
+These provinces are not simply territories without political institutions. They have provincial governments and elected representative institutions, while Papuan constituencies also participate in Indonesia's national political system. Indigenous Papuans themselves occupy positions within these institutions.
+
+That does not mean those institutions are perfect. It does not mean every Papuan feels adequately represented, and it certainly does not prevent activists from advocating different political arrangements. But we cannot discuss representation honestly while ignoring the Papuans who actually participate in Papua's provincial and Indonesia's national democratic institutions.
+
+This is where I believe Vanuatu's understanding needs to become much broader.
+
+For years, many Pacific audiences have received their understanding of Papua predominantly through independence campaigns, advocacy material and social media. ULMWP is one political movement representing a particular political objective. It should not automatically be treated as the voice of every Indigenous Papuan.
+
+If Vanuatu genuinely wants to understand what Papuans think, then engage more widely.
+
+Talk to Papuan governors and legislators. Talk to Indigenous representatives, academics, churches, customary leaders, women, students, businesses and civil-society organisations. Talk to those who support independence, those who support greater autonomy and those who consider themselves Indonesian.
+
+Then compare those perspectives.
+
+That is far more credible than allowing our understanding of millions of people to be determined principally by whichever activist campaign is most visible on Facebook.
+
+And this brings us back to the central argument of this article: before Vanuatu reaffirms a policy simply because we have followed it for decades, we should first make sure we properly understand the Papua of today—not merely the Papua presented to us through political campaigning.
+
 ## SPECIAL AUTONOMY ALSO HAS TO BE PART OF THE DISCUSSION
 
 Another subject rarely explained properly in Vanuatu is Papua's special-autonomy system.
