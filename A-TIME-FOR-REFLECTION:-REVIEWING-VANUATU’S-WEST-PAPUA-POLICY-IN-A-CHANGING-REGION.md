@@ -77,7 +77,7 @@ Consider the scale of that figure. Even at the lower end of the estimate, we are
 
 To me, that represents a much broader and potentially more productive vision of Melanesian solidarity.
 
-WE ALSO NEED TO UNDERSTAND WHAT “WEST PAPUA” MEANS TODAY
+## WE ALSO NEED TO UNDERSTAND WHAT “WEST PAPUA” MEANS TODAY
 
 There is another problem that this discussion has exposed: many people outside Indonesia have surprisingly little knowledge of Papua's present political and administrative structure.
 
