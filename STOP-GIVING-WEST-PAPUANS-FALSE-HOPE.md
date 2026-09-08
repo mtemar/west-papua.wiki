@@ -1,4 +1,4 @@
-# STOP GIVING PAPUANS FALSE HOPE
+# STOP GIVING WEST PAPUANS FALSE HOPE
 
 For more than four decades, Vanuatu has spoken strongly about Papua at regional and international forums.
 
